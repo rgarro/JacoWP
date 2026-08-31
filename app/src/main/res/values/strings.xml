@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">JacoWP</string>
+    <string name="find_beach_btn">GET WEATHER</string>
+    <string name="find_beach_txt">Click to Find Beach</string>
+    <string-array name="beach_names">
+        <item>el_nido_de_las_lapas</item>
+        <item>nemalys_lookout</item>
+        <item>puntarenas</item>
+        <item>puerto_limon</item>
+        <item>jaco_playa</item>
+    </string-array>
 </resources>
