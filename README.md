@@ -1,14 +1,11 @@
 # JacoWP
 
-A Windfinder API Mashup Hack to Check out Kitesurf conditions on local spots
+A WeatherPI Mashup Hack to Check out Kitesurf conditions on local spots
 
-En Jaco NO se puede Tener FoilDrive , Las Prostitutas de Jaco son envidiosas y roban
+Looking for sponsors https://ozonekites.com/kite/kites/zephyr-v8-ultra-x/
 
-En Barranca la Bandas de piedreros SE Roban el FoilDrive
+Did you like it? send me funds,help me to pay my Zephyr V8  ... [Paypal](https://www.paypal.me/gospelOfLuke/25).
 
-En Miramar sus tios Ladrones se le roban algo si pueden
+NAISH Fish Surfboard
 
-Se podria tener FoilDrive en Tibas y una SunNove de 5'5 aggarando el Bus de Limon en la pista 
-y llendo al parque de Piuta caminano desde los caribenos en Limon
-
-Entonces esto tiene que ser con orillas del Lago Provo o de las Lagunas de Denver?
+[![herbie nichols ... ](https://raw.githubusercontent.com/rgarro/JacoWP/refs/heads/main/screen.png)
